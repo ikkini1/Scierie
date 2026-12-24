@@ -1,0 +1,34 @@
+Name: Scierie
+short-description: Four-voice polyphonic MIDI synthesizer for Workshop System Computer
+Language: C++ (Pico SDK + ComputerCard)
+Creator: ikkini
+Version: "1.0.0"
+Status: Released
+License: MIT
+demo-link: https://youtu.be/4sPQpiW_2Kc
+
+contact:
+  social:
+    github: https://github.com/ikkini1
+
+tags:
+  - synthesizer
+  - polyphonic
+  - midi
+  - oscillator
+  - braids
+  - cv
+  - aftertouch
+
+summary: |
+  Scierie is an alternative firmware for the Music Thing Modular Workshop
+  System Computer Rev 1.1.
+
+  It turns the Computer Card into a four-voice polyphonic synthesizer,
+  with two Saw Wave oscillators per voice based on Mutable Instruments Braids.
+
+  It features USB MIDI Host, Mono and Poly modes, portamento, an ADSR
+  envelope, MIDI pitch bend, modulation wheel and channel aftertouch.
+
+  CV OUT 1 provides MIDI note pitch in 1V/oct format.
+  CV OUT 2 converts MIDI channel aftertouch into a 0–5V control voltage.
