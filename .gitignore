@@ -1,0 +1,10 @@
+/build/
+/.vscode/
+**/*.backup
+**/*.bak
+**/*.before-*
+**/*.abandoned-*
+**/*.4voices-working
+**/*.4voices-2osc-adsr-q15-working
+**/*.4voices-pickup-working
+**/*.prebuffer.backup
