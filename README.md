@@ -6,6 +6,8 @@ Scierie is an alternative firmware for the Music Thing Modular Workshop System C
 
 It turns the Computer card into a MIDI-controlled synthesizer with up to four voices and two Saw Wave oscillators per voice based on MI Braids.
 
+[![Watch the Scierie demo](https://img.youtube.com/vi/4sPQpiW_2Kc/hqdefault.jpg)](https://youtu.be/4sPQpiW_2Kc)
+
 ## Features
 
 - Four-voice polyphony.
