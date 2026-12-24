@@ -70,7 +70,7 @@ panel:
       type: cv
 
     - id: CVOut2
-      name: Afetrtouch
+      name: Aftertouch
       description: Translation into CV of the Channel Aftertouch of the MIDI keyboard; 0–5 V.
       type: cv
 
