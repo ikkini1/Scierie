@@ -21,14 +21,6 @@ tags:
   - aftertouch
 
 summary: |
-  Scierie is an alternative firmware for the Music Thing Modular Workshop
-  System Computer Rev 1.1.
+  Scierie is a quite simple card, it turns the Workshop Computer into a polyphonic synthesizer. I kept the essential to get a direct and simple instrument. Just hook up a MIDI keyboard via USB and start playing lush sounds.
 
-  It turns the Computer Card into a four-voice polyphonic synthesizer,
-  with two Saw Wave oscillators per voice based on Mutable Instruments Braids.
-
-  It features USB MIDI Host, Mono and Poly modes, portamento, an ADSR
-  envelope, MIDI pitch bend, modulation wheel and channel aftertouch.
-
-  CV OUT 1 provides MIDI note pitch in 1V/oct format.
-  CV OUT 2 converts MIDI channel aftertouch into a 0–5V control voltage.
+  You can play polyphonically up to 4 voices of two Saw Waves based on Mutable Instrument Braids or a single voice with portamento. You get access to ADSR enveloppes and MIDI integration.
